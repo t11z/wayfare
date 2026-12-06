@@ -48,4 +48,4 @@ Der Cron-Job muss `POST /api/cron/digest` mit `Authorization: Bearer $CRON_SECRE
 
 ## Immer noch festgefahren?
 
-Öffne ein [Issue](https://github.com/nullthrone/wayfare/issues/new/choose) mit Deployment-Typ, Version und Logs (Secrets entfernen).
+Öffne ein [Issue](https://github.com/t11z/wayfare/issues/new/choose) mit Deployment-Typ, Version und Logs (Secrets entfernen).

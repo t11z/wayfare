@@ -25,7 +25,7 @@
 - [ ] Limit admins to people you trust
 - [ ] Private bucket for S3
 
-Found a vulnerability? Please report it privately — see [SECURITY.md](https://github.com/nullthrone/wayfare/blob/main/SECURITY.md).
+Found a vulnerability? Please report it privately — see [SECURITY.md](https://github.com/t11z/wayfare/blob/main/SECURITY.md).
 
 ## Privacy and GDPR notes
 

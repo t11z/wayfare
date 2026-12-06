@@ -2,7 +2,7 @@ import Link from "next/link";
 import { getTranslations } from "next-intl/server";
 import { getInstanceSettings } from "@/server/services/admin";
 
-export const REPO_URL = "https://github.com/nullthrone/wayfare";
+export const REPO_URL = "https://github.com/t11z/wayfare";
 
 export async function SiteFooter() {
   const t = await getTranslations("common");

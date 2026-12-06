@@ -1,6 +1,6 @@
 # Foto-Quellen (Google Fotos & Drive)
 
-Owner können Fotos aus Google Fotos und Google Drive importieren. Dafür brauchst du ein eigenes Google-Cloud-Projekt. Die Fotos werden in Wayfare *kopiert* ([Warum](https://github.com/nullthrone/wayfare/blob/main/docs/adr/0003-import-not-link.md)).
+Owner können Fotos aus Google Fotos und Google Drive importieren. Dafür brauchst du ein eigenes Google-Cloud-Projekt. Die Fotos werden in Wayfare *kopiert* ([Warum](https://github.com/t11z/wayfare/blob/main/docs/adr/0003-import-not-link.md)).
 
 Die Import-Schaltflächen erscheinen nur, wenn die Anbindung konfiguriert ist.
 

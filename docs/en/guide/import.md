@@ -8,7 +8,7 @@ The import buttons appear only when the operator configured the Google integrati
 
 ## Why photos are copied
 
-Wayfare **copies** the selected photos into its own storage instead of linking to them. This is deliberate (see [ADR 0003](https://github.com/nullthrone/wayfare/blob/main/docs/adr/0003-import-not-link.md)):
+Wayfare **copies** the selected photos into its own storage instead of linking to them. This is deliberate (see [ADR 0003](https://github.com/t11z/wayfare/blob/main/docs/adr/0003-import-not-link.md)):
 
 - Google only gives apps temporary access to the photos you select; the picture links expire after about an hour. Live linking is technically impossible.
 - Your album keeps working even if you later disconnect Google, delete the original or change your Google account.

@@ -1,7 +1,7 @@
 import { defineConfig, type DefaultTheme } from "vitepress";
 import { withMermaid } from "vitepress-plugin-mermaid";
 
-const REPO = "https://github.com/nullthrone/wayfare";
+const REPO = "https://github.com/t11z/wayfare";
 const KOFI = "https://ko-fi.com/tsprock";
 
 type Lang = "en" | "de";

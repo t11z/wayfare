@@ -1,11 +1,11 @@
 # Mitmachen & Doku-Automatisierung
 
-Wayfare ist Open Source (MIT) und freut sich über Beiträge: Fehlerberichte, Themes, Übersetzungen, Foto-Quellen, Login-Anbieter und Dokumentation. Den vollständigen Leitfaden findest du in [CONTRIBUTING.md](https://github.com/nullthrone/wayfare/blob/main/CONTRIBUTING.md) (auf Englisch). Die wichtigsten Punkte:
+Wayfare ist Open Source (MIT) und freut sich über Beiträge: Fehlerberichte, Themes, Übersetzungen, Foto-Quellen, Login-Anbieter und Dokumentation. Den vollständigen Leitfaden findest du in [CONTRIBUTING.md](https://github.com/t11z/wayfare/blob/main/CONTRIBUTING.md) (auf Englisch). Die wichtigsten Punkte:
 
 ## Schnellstart
 
 ```bash
-git clone https://github.com/nullthrone/wayfare.git && cd wayfare
+git clone https://github.com/t11z/wayfare.git && cd wayfare
 npm ci
 cp .env.example .env     # WAYFARE_SECRET setzen (32+ Zeichen)
 npm run dev
@@ -18,7 +18,7 @@ Führe vor dem PR `npm run lint && npm run typecheck && npm test` aus. Nutze [Co
 - Ports & Adapters: Nur `src/server/container.ts` wählt Implementierungen; die Autorisierung liegt in `src/server/services`.
 - Aller UI-Text über next-intl, **sowohl** `messages/de` **als auch** `messages/en`; Deutsch duzt.
 - Keine Anfragen Dritter aus dem Browser (selbst gehostete Schriften, keine Analyse).
-- Erweitern: [Theme hinzufügen](https://github.com/nullthrone/wayfare/blob/main/CONTRIBUTING.md#how-to-add-a-theme), [Foto-Quelle](https://github.com/nullthrone/wayfare/blob/main/CONTRIBUTING.md#how-to-add-a-photo-source-adapter) oder [Login-Anbieter](https://github.com/nullthrone/wayfare/blob/main/CONTRIBUTING.md#how-to-add-a-login-provider).
+- Erweitern: [Theme hinzufügen](https://github.com/t11z/wayfare/blob/main/CONTRIBUTING.md#how-to-add-a-theme), [Foto-Quelle](https://github.com/t11z/wayfare/blob/main/CONTRIBUTING.md#how-to-add-a-photo-source-adapter) oder [Login-Anbieter](https://github.com/t11z/wayfare/blob/main/CONTRIBUTING.md#how-to-add-a-login-provider).
 
 ## Regeln für die Dokumentation
 
@@ -52,7 +52,7 @@ npx playwright install chromium   # einmalig
 npm run screenshots       # schreibt docs/public/screenshots/{de,en}/*.png
 ```
 
-Alle Demo-Konten haben das Passwort `wayfare-demo`: `admin@wayfare.demo` (Admin), `thomas@wayfare.demo` (Owner) sowie die Gäste `mia@`, `jonas@`, `oma.erika@` und `ben@wayfare.demo`. Das passwortgeschützte Hochzeitsalbum hat das Album-Passwort `lena-jonas`. Fotos werden aus `e2e/fixtures/photos/<name>.jpg` übernommen, falls vorhanden (siehe dortige `PROMPTS.md`); fehlende Dateien ersetzt das Skript durch generierte Platzhalter. Details: [`e2e/README.md`](https://github.com/nullthrone/wayfare/blob/main/e2e/README.md).
+Alle Demo-Konten haben das Passwort `wayfare-demo`: `admin@wayfare.demo` (Admin), `thomas@wayfare.demo` (Owner) sowie die Gäste `mia@`, `jonas@`, `oma.erika@` und `ben@wayfare.demo`. Das passwortgeschützte Hochzeitsalbum hat das Album-Passwort `lena-jonas`. Fotos werden aus `e2e/fixtures/photos/<name>.jpg` übernommen, falls vorhanden (siehe dortige `PROMPTS.md`); fehlende Dateien ersetzt das Skript durch generierte Platzhalter. Details: [`e2e/README.md`](https://github.com/t11z/wayfare/blob/main/e2e/README.md).
 
 ## Das Projekt unterstützen
 

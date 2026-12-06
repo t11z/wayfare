@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Wayfare - interactive Firebase bootstrap for Google Cloud Shell.
 #
-#   bash <(curl -fsSL https://raw.githubusercontent.com/nullthrone/wayfare/main/scripts/firebase-bootstrap.sh)
+#   bash <(curl -fsSL https://raw.githubusercontent.com/t11z/wayfare/main/scripts/firebase-bootstrap.sh)
 #
 # Creates (or repairs) everything Wayfare needs on Firebase: project APIs, Firestore, a private media
 # bucket, the WAYFARE_ENV secret, an App Hosting backend, IAM, a first deployment, optionally a Cloud
@@ -17,12 +17,12 @@ readonly SECRET_NAME="WAYFARE_ENV"
 readonly SCHEDULER_JOB="wayfare-digest"
 readonly DEPLOYER_NAME="wayfare-deployer"
 readonly WIF_POOL="github"
-readonly DEFAULT_REPO_URL="https://github.com/nullthrone/wayfare"
+readonly DEFAULT_REPO_URL="https://github.com/t11z/wayfare"
 readonly DEFAULT_BRANCH="main"
 readonly MIN_FIREBASE_TOOLS="14.4.0"
 readonly STATE_DIR="${HOME}/.config/wayfare"
 readonly STATE_FILE="${STATE_DIR}/bootstrap.env"
-readonly DOCS_URL="https://nullthrone.github.io/wayfare/en/operator/firebase"
+readonly DOCS_URL="https://t11z.github.io/wayfare/en/operator/firebase"
 
 ASSUME_YES=0
 DRY_RUN=0
@@ -68,7 +68,7 @@ Wayfare Firebase bootstrap (Google Cloud Shell)
 Usage: firebase-bootstrap.sh [options]
 
   --project ID      Use this Google Cloud project ID (created if it does not exist)
-  --repo URL        Git repository to deploy (default: https://github.com/nullthrone/wayfare)
+  --repo URL        Git repository to deploy (default: https://github.com/t11z/wayfare)
   --branch NAME     Branch/tag to deploy (default: main)
   --reconfigure     Ask the instance-configuration questions (step 8) again, even if WAYFARE_ENV exists
   --yes, -y         Non-interactive: accept defaults, skip optional features
@@ -76,7 +76,7 @@ Usage: firebase-bootstrap.sh [options]
   --help, -h        Show this help
 
 Answers are remembered in ~/.config/wayfare/bootstrap.env (no secrets). Secrets live in Secret Manager.
-Docs: https://nullthrone.github.io/wayfare/en/operator/firebase
+Docs: https://t11z.github.io/wayfare/en/operator/firebase
 EOF
 }
 
@@ -689,7 +689,7 @@ step_config() {
     local prov
     for prov in apple facebook discord; do
       if ask_yn "Enable ${prov^} sign-in?" n; then
-        info "  Setup guide: https://nullthrone.github.io/wayfare/en/operator/authentication"
+        info "  Setup guide: https://t11z.github.io/wayfare/en/operator/authentication"
         info "  Redirect URI: ${BASE_URL}/api/auth/callback/${prov}"
         ask v "${prov^} client ID:" "$(env_get "AUTH_${prov^^}_ID")" v_nonempty
         env_set "AUTH_${prov^^}_ID" "$v"
@@ -978,7 +978,7 @@ step_github() {
 
   local vars=("FIREBASE_PROJECT_ID=$PROJECT_ID" "GCP_WIF_PROVIDER=$wif_provider" "GCP_DEPLOY_SA=$sa" "APPHOSTING_REGION=$REGION")
   [ "$CUSTOM_DOMAIN" = 1 ] && vars+=("WAYFARE_PUBLIC_URL=$BASE_URL")
-  [ "$GH_REPO" != "nullthrone/wayfare" ] && vars+=("FIREBASE_DEPLOY_ENABLED=true")
+  [ "$GH_REPO" != "t11z/wayfare" ] && vars+=("FIREBASE_DEPLOY_ENABLED=true")
 
   local set_auto=0
   if command -v gh >/dev/null 2>&1 && q gh auth status >/dev/null 2>&1; then
@@ -1024,7 +1024,7 @@ ${BOLD}Next steps${RESET}
   - Legal pages (imprint/privacy): /admin -> Settings.
 
 ${BOLD}Later${RESET}
-  Re-run / repair:      bash <(curl -fsSL https://raw.githubusercontent.com/nullthrone/wayfare/main/scripts/firebase-bootstrap.sh)
+  Re-run / repair:      bash <(curl -fsSL https://raw.githubusercontent.com/t11z/wayfare/main/scripts/firebase-bootstrap.sh)
   Change configuration: run the script again with --reconfigure (merges; secrets stay stable)
   Update the app:       publish a GitHub Release (if step 13 was set up), or:
                         cd ${CLONE_DIR} && git pull && firebase deploy --only apphosting:${BACKEND} --project ${PROJECT_ID}

@@ -17,7 +17,7 @@ App Hosting setzt den **Blaze-Tarif (Pay-as-you-go)** voraus. Eine kleine Instan
 Öffne [Google Cloud Shell](https://shell.cloud.google.com) (gcloud, Firebase CLI, Node und git sind vorinstalliert und mit deinem Konto angemeldet) und führe aus:
 
 ```bash
-bash <(curl -fsSL https://raw.githubusercontent.com/nullthrone/wayfare/main/scripts/firebase-bootstrap.sh)
+bash <(curl -fsSL https://raw.githubusercontent.com/t11z/wayfare/main/scripts/firebase-bootstrap.sh)
 ```
 
 ::: tip Solange das Skript nicht in `main` gemerged ist
@@ -96,7 +96,7 @@ gcloud projects delete DEIN_PROJEKT       # oder alles auf einmal
 
 **Weitere Auslöser.** Ein von Hand veröffentlichtes GitHub Release (mit der Version als Namen, z. B. `v1.1.0`) oder ein manueller Start des Workflows (optionale Eingabe `ref`) deployt ebenfalls – der übliche Weg in Forks ohne release-please.
 
-**Aktivierung.** Der Deploy-Job läuft, wenn das Repository `nullthrone/wayfare` ist (beim Maintainer immer an) **oder** die Repository-Variable `FIREBASE_DEPLOY_ENABLED` auf `true` steht. In einem Fork oder Klon tut der Workflow also nichts, bis du dich dafür entscheidest; er gibt nur einen Hinweis in der Job-Zusammenfassung aus.
+**Aktivierung.** Der Deploy-Job läuft, wenn das Repository `t11z/wayfare` ist (beim Maintainer immer an) **oder** die Repository-Variable `FIREBASE_DEPLOY_ENABLED` auf `true` steht. In einem Fork oder Klon tut der Workflow also nichts, bis du dich dafür entscheidest; er gibt nur einen Hinweis in der Job-Zusammenfassung aus.
 
 **Repository-Variablen** (Settings → Secrets and variables → Actions → Variables – keine davon ist geheim):
 
@@ -163,7 +163,7 @@ WAYFARE_TRUSTED_PROXIES=2        # mit /api/health?diag=forwarded prüfen
 CRON_SECRET=<zufällig>
 ```
 
-`firestore.indexes.json` ist absichtlich leer: Der Firestore-Adapter sortiert im Speicher, wenn Filter verwendet werden ([ADR 0001](https://github.com/nullthrone/wayfare/blob/main/docs/adr/0001-document-store-port.md)). Die Regeln verbieten **jeden** Client-Zugriff; Wayfare nutzt serverseitig das Admin SDK. Die Storage-Regeln gelten nur für Firebases Standard-Bucket; der oben angelegte private Bucket wird ausschließlich über IAM angesprochen.
+`firestore.indexes.json` ist absichtlich leer: Der Firestore-Adapter sortiert im Speicher, wenn Filter verwendet werden ([ADR 0001](https://github.com/t11z/wayfare/blob/main/docs/adr/0001-document-store-port.md)). Die Regeln verbieten **jeden** Client-Zugriff; Wayfare nutzt serverseitig das Admin SDK. Die Storage-Regeln gelten nur für Firebases Standard-Bucket; der oben angelegte private Bucket wird ausschließlich über IAM angesprochen.
 
 ### Täglicher Digest mit Cloud Scheduler
 

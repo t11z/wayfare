@@ -36,7 +36,7 @@ This Code of Conduct applies within all community spaces, and also applies when 
 
 ## Enforcement
 
-Instances of abusive, harassing, or otherwise unacceptable behavior may be reported to the community leaders responsible for enforcement by contacting the maintainer [@nullthrone](https://github.com/nullthrone) through a GitHub issue (without sensitive details) or a private [GitHub Security Advisory](https://github.com/nullthrone/wayfare/security/advisories/new) if the matter is sensitive. All complaints will be reviewed and investigated promptly and fairly.
+Instances of abusive, harassing, or otherwise unacceptable behavior may be reported to the community leaders responsible for enforcement by contacting the maintainer [@t11z](https://github.com/t11z) through a GitHub issue (without sensitive details) or a private [GitHub Security Advisory](https://github.com/t11z/wayfare/security/advisories/new) if the matter is sensitive. All complaints will be reviewed and investigated promptly and fairly.
 
 All community leaders are obligated to respect the privacy and security of the reporter of any incident.
 

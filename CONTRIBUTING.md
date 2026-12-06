@@ -2,7 +2,7 @@
 
 Thanks for helping! Wayfare is a small, friendly project — bug reports, docs fixes, translations, themes and new features are all welcome. By participating you agree to the [Code of Conduct](CODE_OF_CONDUCT.md).
 
-> 🌱 **New here?** Look for issues labelled [`good first issue`](https://github.com/nullthrone/wayfare/labels/good%20first%20issue) or [`help wanted`](https://github.com/nullthrone/wayfare/labels/help%20wanted). Adding a theme or fixing a doc page is a great start. Not sure whether an idea fits? Open a feature request first.
+> 🌱 **New here?** Look for issues labelled [`good first issue`](https://github.com/t11z/wayfare/labels/good%20first%20issue) or [`help wanted`](https://github.com/t11z/wayfare/labels/help%20wanted). Adding a theme or fixing a doc page is a great start. Not sure whether an idea fits? Open a feature request first.
 
 ## Setup
 

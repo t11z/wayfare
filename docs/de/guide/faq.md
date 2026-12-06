@@ -34,4 +34,4 @@ Es ist bewusst zurückhaltend – nur Kerze, weißes Herz, Taube und Rose.
 Deutsch und Englisch.
 
 ### Wo melde ich Fehler oder wünsche mir Funktionen?
-Auf [GitHub](https://github.com/nullthrone/wayfare/issues).
+Auf [GitHub](https://github.com/t11z/wayfare/issues).

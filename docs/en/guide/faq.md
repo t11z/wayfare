@@ -34,4 +34,4 @@ It is intentionally restrained — candles, a white heart, a dove and a rose onl
 German and English.
 
 ### Where do I report bugs or ask for features?
-On [GitHub](https://github.com/nullthrone/wayfare/issues).
+On [GitHub](https://github.com/t11z/wayfare/issues).
