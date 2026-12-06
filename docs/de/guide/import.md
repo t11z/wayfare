@@ -8,7 +8,7 @@ Die Import-Schaltflächen erscheinen nur, wenn der Betreiber die Google-Anbindun
 
 ## Warum Fotos kopiert werden
 
-Wayfare **kopiert** die ausgewählten Fotos in den eigenen Speicher, statt sie nur zu verlinken. Das ist Absicht (siehe [ADR 0003](https://github.com/nullthrone/wayfare/blob/main/docs/adr/0003-import-not-link.md)):
+Wayfare **kopiert** die ausgewählten Fotos in den eigenen Speicher, statt sie nur zu verlinken. Das ist Absicht (siehe [ADR 0003](https://github.com/t11z/wayfare/blob/main/docs/adr/0003-import-not-link.md)):
 
 - Google gibt Apps nur zeitlich begrenzten Zugriff auf die ausgewählten Fotos; die Bildlinks laufen nach etwa einer Stunde ab. Dauerhaftes Verlinken ist technisch unmöglich.
 - Dein Album funktioniert weiter, auch wenn du Google später trennst, das Original löschst oder dein Google-Konto wechselst.

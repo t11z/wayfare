@@ -48,4 +48,4 @@ The cron job must call `POST /api/cron/digest` with `Authorization: Bearer $CRON
 
 ## Still stuck?
 
-Open an [issue](https://github.com/nullthrone/wayfare/issues/new/choose) with your deployment type, version and logs (remove secrets).
+Open an [issue](https://github.com/t11z/wayfare/issues/new/choose) with your deployment type, version and logs (remove secrets).

@@ -1,11 +1,11 @@
 # Contributing & docs automation
 
-Wayfare is open source (MIT) and welcomes contributions: bug reports, themes, translations, photo sources, login providers and documentation. The full guide is [CONTRIBUTING.md](https://github.com/nullthrone/wayfare/blob/main/CONTRIBUTING.md). The highlights:
+Wayfare is open source (MIT) and welcomes contributions: bug reports, themes, translations, photo sources, login providers and documentation. The full guide is [CONTRIBUTING.md](https://github.com/t11z/wayfare/blob/main/CONTRIBUTING.md). The highlights:
 
 ## Quick start
 
 ```bash
-git clone https://github.com/nullthrone/wayfare.git && cd wayfare
+git clone https://github.com/t11z/wayfare.git && cd wayfare
 npm ci
 cp .env.example .env     # set WAYFARE_SECRET (32+ chars)
 npm run dev
@@ -18,7 +18,7 @@ Run `npm run lint && npm run typecheck && npm test` before opening a PR. Use [Co
 - Ports & adapters: only `src/server/container.ts` chooses implementations; authorisation lives in `src/server/services`.
 - All UI text via next-intl, **both** `messages/de` and `messages/en`; German uses "du".
 - No third-party requests from the browser (self-hosted fonts, no analytics).
-- Extending: [add a theme](https://github.com/nullthrone/wayfare/blob/main/CONTRIBUTING.md#how-to-add-a-theme), [a photo source](https://github.com/nullthrone/wayfare/blob/main/CONTRIBUTING.md#how-to-add-a-photo-source-adapter) or [a login provider](https://github.com/nullthrone/wayfare/blob/main/CONTRIBUTING.md#how-to-add-a-login-provider).
+- Extending: [add a theme](https://github.com/t11z/wayfare/blob/main/CONTRIBUTING.md#how-to-add-a-theme), [a photo source](https://github.com/t11z/wayfare/blob/main/CONTRIBUTING.md#how-to-add-a-photo-source-adapter) or [a login provider](https://github.com/t11z/wayfare/blob/main/CONTRIBUTING.md#how-to-add-a-login-provider).
 
 ## Documentation rules
 
@@ -52,7 +52,7 @@ npx playwright install chromium   # once
 npm run screenshots       # writes docs/public/screenshots/{de,en}/*.png
 ```
 
-All demo accounts share the password `wayfare-demo`: `admin@wayfare.demo` (admin), `thomas@wayfare.demo` (owner), and the guests `mia@`, `jonas@`, `oma.erika@` and `ben@wayfare.demo`. The password-protected wedding album uses the album password `lena-jonas`. Photos are taken from `e2e/fixtures/photos/<name>.jpg` when present (see `PROMPTS.md` there); missing files are replaced by generated placeholders. Details: [`e2e/README.md`](https://github.com/nullthrone/wayfare/blob/main/e2e/README.md).
+All demo accounts share the password `wayfare-demo`: `admin@wayfare.demo` (admin), `thomas@wayfare.demo` (owner), and the guests `mia@`, `jonas@`, `oma.erika@` and `ben@wayfare.demo`. The password-protected wedding album uses the album password `lena-jonas`. Photos are taken from `e2e/fixtures/photos/<name>.jpg` when present (see `PROMPTS.md` there); missing files are replaced by generated placeholders. Details: [`e2e/README.md`](https://github.com/t11z/wayfare/blob/main/e2e/README.md).
 
 ## Support the project
 

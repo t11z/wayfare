@@ -35,7 +35,7 @@ flowchart LR
 | `PhotoSourceAdapter` | Google Photos Picker, Google Drive Picker | same |
 | Auth | Better Auth on top of the `DocumentStore` | same |
 
-Why one generic `DocumentStore`? See [ADR 0001](https://github.com/nullthrone/wayfare/blob/main/docs/adr/0001-document-store-port.md).
+Why one generic `DocumentStore`? See [ADR 0001](https://github.com/t11z/wayfare/blob/main/docs/adr/0001-document-store-port.md).
 
 ## Pages in this guide
 

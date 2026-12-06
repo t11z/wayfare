@@ -4,12 +4,12 @@
 
 ### Share photo albums like postcards — via QR code.
 
-[![CI](https://github.com/nullthrone/wayfare/actions/workflows/ci.yml/badge.svg)](https://github.com/nullthrone/wayfare/actions/workflows/ci.yml)
-[![Docs](https://github.com/nullthrone/wayfare/actions/workflows/docs.yml/badge.svg)](https://nullthrone.github.io/wayfare/)
+[![CI](https://github.com/t11z/wayfare/actions/workflows/ci.yml/badge.svg)](https://github.com/t11z/wayfare/actions/workflows/ci.yml)
+[![Docs](https://github.com/t11z/wayfare/actions/workflows/docs.yml/badge.svg)](https://t11z.github.io/wayfare/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-support-ff5e5b?logo=ko-fi&logoColor=white)](https://ko-fi.com/tsprock)
 
-[📚 Documentation](https://nullthrone.github.io/wayfare/) · [🚀 Quick start](#-quick-start) · [☁️ Firebase](#️-deploy-on-firebase) · [🤝 Contributing](#-contributing) · [🇩🇪 Deutsch](#-deutsch)
+[📚 Documentation](https://t11z.github.io/wayfare/) · [🚀 Quick start](#-quick-start) · [☁️ Firebase](#️-deploy-on-firebase) · [🤝 Contributing](#-contributing) · [🇩🇪 Deutsch](#-deutsch)
 
 <img src="docs/public/screenshots/en/viewer-grid.png" alt="A Wayfare album with the birthday theme" width="820">
 
@@ -42,14 +42,14 @@ Run it yourself with **Docker** (SQLite + local disk or S3) or serverless on **F
 ### Docker Compose (self-hosted)
 
 ```bash
-git clone https://github.com/nullthrone/wayfare.git
+git clone https://github.com/t11z/wayfare.git
 cd wayfare
 cp .env.example .env
 # edit .env: WAYFARE_SECRET (32+ random chars), WAYFARE_BASE_URL, WAYFARE_ADMIN_EMAILS
 docker compose up -d --build
 ```
 
-Open <http://localhost:3000>. Whoever signs up with an address from `WAYFARE_ADMIN_EMAILS` (or the very first user) becomes admin. Optional profiles: `--profile cron` (daily digest), `--profile minio` (S3 for testing). Put a reverse proxy with HTTPS in front for production — see the [self-hosting guide](https://nullthrone.github.io/wayfare/en/operator/self-hosting).
+Open <http://localhost:3000>. Whoever signs up with an address from `WAYFARE_ADMIN_EMAILS` (or the very first user) becomes admin. Optional profiles: `--profile cron` (daily digest), `--profile minio` (S3 for testing). Put a reverse proxy with HTTPS in front for production — see the [self-hosting guide](https://t11z.github.io/wayfare/en/operator/self-hosting).
 
 ### Local development
 
@@ -67,12 +67,12 @@ Needs Node.js 22.20 or later. Without `SMTP_URL`, magic links are printed to the
 Open [Google Cloud Shell](https://shell.cloud.google.com) and run the interactive, re-runnable bootstrap — it sets up the project, Firestore, a private media bucket, the `WAYFARE_ENV` config secret and an App Hosting backend, deploys Wayfare and measures the proxy setup:
 
 ```bash
-bash <(curl -fsSL https://raw.githubusercontent.com/nullthrone/wayfare/main/scripts/firebase-bootstrap.sh)
+bash <(curl -fsSL https://raw.githubusercontent.com/t11z/wayfare/main/scripts/firebase-bootstrap.sh)
 ```
 
 Needs the **Blaze** plan (small instances usually stay near the free quotas). Optional: a daily-digest Cloud Scheduler job and a GitHub Actions workflow that deploys on every GitHub Release (always on in this repo, opt-in in forks via `FIREBASE_DEPLOY_ENABLED`).
 
-Full walkthrough incl. manual setup: [Firebase guide](https://nullthrone.github.io/wayfare/en/operator/firebase).
+Full walkthrough incl. manual setup: [Firebase guide](https://t11z.github.io/wayfare/en/operator/firebase).
 
 ## 🧱 Architecture
 
@@ -101,11 +101,11 @@ Details: [ARCHITECTURE.md](ARCHITECTURE.md) and the [ADRs](docs/adr).
 
 ## 📚 Documentation
 
-**<https://nullthrone.github.io/wayfare/>** — user guide and operator guide in English and German: albums, sharing & printing, themes, moderation, Docker, Firebase, login providers, Google import, security & GDPR notes, full configuration reference.
+**<https://t11z.github.io/wayfare/>** — user guide and operator guide in English and German: albums, sharing & printing, themes, moderation, Docker, Firebase, login providers, Google import, security & GDPR notes, full configuration reference.
 
 ## 🤝 Contributing
 
-Contributions are very welcome — start with [CONTRIBUTING.md](CONTRIBUTING.md) (setup, conventions, adding themes/sources/login providers, Conventional Commits). Look for [`good first issue`](https://github.com/nullthrone/wayfare/labels/good%20first%20issue). Please follow the [Code of Conduct](CODE_OF_CONDUCT.md); report vulnerabilities privately as described in [SECURITY.md](SECURITY.md).
+Contributions are very welcome — start with [CONTRIBUTING.md](CONTRIBUTING.md) (setup, conventions, adding themes/sources/login providers, Conventional Commits). Look for [`good first issue`](https://github.com/t11z/wayfare/labels/good%20first%20issue). Please follow the [Code of Conduct](CODE_OF_CONDUCT.md); report vulnerabilities privately as described in [SECURITY.md](SECURITY.md).
 
 ## 💖 Sponsoring
 
@@ -128,6 +128,6 @@ The sample photos used for demo data and documentation screenshots (`e2e/fixture
 
 **Wayfare** teilt Fotoalben wie eine Postkarte – nur moderner: Album erstellen, Theme passend zum Anlass wählen, QR-Code auf Postkarte oder Sticker drucken, fertig. Selbst gehostet (Docker) oder auf Firebase, ohne Tracking.
 
-📚 **Dokumentation (Deutsch):** <https://nullthrone.github.io/wayfare/de/guide/> · Betreiberhandbuch: <https://nullthrone.github.io/wayfare/de/operator/>
+📚 **Dokumentation (Deutsch):** <https://t11z.github.io/wayfare/de/guide/> · Betreiberhandbuch: <https://t11z.github.io/wayfare/de/operator/>
 
 Schnellstart: `cp .env.example .env`, `WAYFARE_SECRET` setzen, `docker compose up -d --build`, <http://localhost:3000> öffnen.

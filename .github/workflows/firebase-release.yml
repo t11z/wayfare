@@ -6,7 +6,7 @@ name: Firebase release
 # hand, or manually via "Run workflow".
 #
 # Activation
-#   - Always on in the maintainer's repository (nullthrone/wayfare).
+#   - Always on in the maintainer's repository (t11z/wayfare).
 #   - Opt-in everywhere else (forks, clones): set the repository VARIABLE FIREBASE_DEPLOY_ENABLED=true
 #     (Settings -> Secrets and variables -> Actions -> Variables). Otherwise the run only prints a hint.
 #
@@ -55,7 +55,7 @@ jobs:
     steps:
       - id: check
         env:
-          IS_MAINTAINER_REPO: ${{ github.repository == 'nullthrone/wayfare' }}
+          IS_MAINTAINER_REPO: ${{ github.repository == 't11z/wayfare' }}
           OPT_IN: ${{ vars.FIREBASE_DEPLOY_ENABLED }}
         run: |
           if [ "$IS_MAINTAINER_REPO" = "true" ] || [ "$OPT_IN" = "true" ]; then
@@ -68,12 +68,12 @@ jobs:
               echo "This repository is not set up for automatic Firebase deployments. To enable it:"
               echo
               echo "1. Run the bootstrap script in Google Cloud Shell - it can configure everything below for you:"
-              echo "   \`bash <(curl -fsSL https://raw.githubusercontent.com/nullthrone/wayfare/main/scripts/firebase-bootstrap.sh)\`"
+              echo "   \`bash <(curl -fsSL https://raw.githubusercontent.com/t11z/wayfare/main/scripts/firebase-bootstrap.sh)\`"
               echo "2. Or set these **repository variables** (Settings -> Secrets and variables -> Actions -> Variables):"
               echo "   \`FIREBASE_DEPLOY_ENABLED=true\`, \`FIREBASE_PROJECT_ID\`, \`GCP_WIF_PROVIDER\`, \`GCP_DEPLOY_SA\`"
               echo "   (optional: \`APPHOSTING_BACKEND\`, \`APPHOSTING_REGION\`, \`WAYFARE_PUBLIC_URL\`)."
               echo
-              echo "Docs: https://nullthrone.github.io/wayfare/en/operator/firebase"
+              echo "Docs: https://t11z.github.io/wayfare/en/operator/firebase"
             } >> "$GITHUB_STEP_SUMMARY"
             echo "::notice::Firebase deploy skipped: set the repository variable FIREBASE_DEPLOY_ENABLED=true to enable it (see the job summary)."
           fi

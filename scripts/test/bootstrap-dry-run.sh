@@ -96,7 +96,7 @@ scenario() { # scenario NAME resume(0|1) [env...] -- args...
 
 # ------------------------------------------------------------------ A: fresh project, all defaults
 mkdir -p "$work/home-fresh"
-scenario fresh 0 STUB_XFF='["6.6.6.6","203.0.113.7","10.0.0.1","10.0.0.2"]' -- --dry-run --yes --project wayfare-demo --repo https://github.com/nullthrone/wayfare
+scenario fresh 0 STUB_XFF='["6.6.6.6","203.0.113.7","10.0.0.1","10.0.0.2"]' -- --dry-run --yes --project wayfare-demo --repo https://github.com/t11z/wayfare
 [ "$RC" = 0 ] || { echo "  FAIL: exit code $RC"; tail -20 "$OUT"; fail=1; }
 check "all 14 steps shown" '\[14/14\]' "$OUT"
 check "billing linked (printed)" 'billing projects link wayfare-demo --billing-account=0123-4567-89AB' "$OUT"

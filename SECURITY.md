@@ -9,7 +9,7 @@ Wayfare is pre-1.0. Security fixes are made on the `main` branch and released as
 **Please do not open a public issue for security problems.**
 
 Report privately through GitHub Security Advisories:
-👉 <https://github.com/nullthrone/wayfare/security/advisories/new>
+👉 <https://github.com/t11z/wayfare/security/advisories/new>
 
 Please include a description, steps to reproduce or a proof of concept, affected version/commit, deployment type (self-hosted / Firebase) and your assessment of the impact.
 
@@ -27,4 +27,4 @@ In scope: authentication/authorisation bypasses, album access control (slug, pas
 
 Out of scope: findings requiring a compromised admin or server, missing hardening of *your* reverse proxy, denial of service by volume, social engineering.
 
-The security model is described in the [operator guide](https://nullthrone.github.io/wayfare/en/operator/security).
+The security model is described in the [operator guide](https://t11z.github.io/wayfare/en/operator/security).

@@ -17,7 +17,7 @@ App Hosting requires the **Blaze (pay-as-you-go)** plan. A small instance (1 vCP
 Open [Google Cloud Shell](https://shell.cloud.google.com) (gcloud, the Firebase CLI, Node and git are preinstalled and signed in with your account) and run:
 
 ```bash
-bash <(curl -fsSL https://raw.githubusercontent.com/nullthrone/wayfare/main/scripts/firebase-bootstrap.sh)
+bash <(curl -fsSL https://raw.githubusercontent.com/t11z/wayfare/main/scripts/firebase-bootstrap.sh)
 ```
 
 ::: tip Until the script is merged into `main`
@@ -96,7 +96,7 @@ gcloud projects delete YOUR_PROJECT       # or everything at once
 
 **Other triggers.** Publishing a GitHub Release by hand (named like the version, e.g. `v1.1.0`) or starting the workflow manually (optional input `ref`) also deploys — the usual way in forks that do not use release-please.
 
-**Activation.** The deploy job runs if the repository is `nullthrone/wayfare` (always on for the maintainer) **or** the repository variable `FIREBASE_DEPLOY_ENABLED` is `true`. In a fork or clone the workflow therefore does nothing until you opt in; it only prints a hint in the job summary.
+**Activation.** The deploy job runs if the repository is `t11z/wayfare` (always on for the maintainer) **or** the repository variable `FIREBASE_DEPLOY_ENABLED` is `true`. In a fork or clone the workflow therefore does nothing until you opt in; it only prints a hint in the job summary.
 
 **Repository variables** (Settings → Secrets and variables → Actions → Variables — none is a secret):
 
@@ -163,7 +163,7 @@ WAYFARE_TRUSTED_PROXIES=2        # verify with /api/health?diag=forwarded
 CRON_SECRET=<random>
 ```
 
-`firestore.indexes.json` is empty on purpose: the Firestore adapter sorts in memory when filters are used ([ADR 0001](https://github.com/nullthrone/wayfare/blob/main/docs/adr/0001-document-store-port.md)). The rules deny **all** client access; Wayfare uses the Admin SDK on the server. The Storage rules only govern Firebase's default bucket; the private bucket created above is reached through IAM only.
+`firestore.indexes.json` is empty on purpose: the Firestore adapter sorts in memory when filters are used ([ADR 0001](https://github.com/t11z/wayfare/blob/main/docs/adr/0001-document-store-port.md)). The rules deny **all** client access; Wayfare uses the Admin SDK on the server. The Storage rules only govern Firebase's default bucket; the private bucket created above is reached through IAM only.
 
 ### Daily digest with Cloud Scheduler
 

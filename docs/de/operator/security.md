@@ -25,7 +25,7 @@
 - [ ] Admins auf vertrauenswürdige Personen beschränken
 - [ ] Privater Bucket bei S3
 
-Schwachstelle gefunden? Bitte melde sie vertraulich – siehe [SECURITY.md](https://github.com/nullthrone/wayfare/blob/main/SECURITY.md).
+Schwachstelle gefunden? Bitte melde sie vertraulich – siehe [SECURITY.md](https://github.com/t11z/wayfare/blob/main/SECURITY.md).
 
 ## Datenschutz und DSGVO-Hinweise
 

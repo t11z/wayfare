@@ -5,7 +5,7 @@ You need a server with Docker (and the compose plugin), a domain name and ideall
 ## 1. Get the code and configure
 
 ```bash
-git clone https://github.com/nullthrone/wayfare.git
+git clone https://github.com/t11z/wayfare.git
 cd wayfare
 cp .env.example .env
 ```
@@ -103,7 +103,7 @@ git pull
 docker compose up -d --build
 ```
 
-There are no migration steps: documents are parsed and defaulted by the services. Take a backup before major upgrades. Check the [releases](https://github.com/nullthrone/wayfare/releases) for notes.
+There are no migration steps: documents are parsed and defaulted by the services. Take a backup before major upgrades. Check the [releases](https://github.com/t11z/wayfare/releases) for notes.
 
 ## Running without Docker
 

@@ -14,7 +14,7 @@ hero:
       link: /de/guide/
     - theme: alt
       text: GitHub
-      link: https://github.com/nullthrone/wayfare
+      link: https://github.com/t11z/wayfare
 features:
   - icon: 📮
     title: Postcard + QR code
