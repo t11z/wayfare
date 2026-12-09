@@ -110,7 +110,7 @@ jobs:
             exit 1
           fi
 
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           # Under workflow_call github.ref is refs/heads/main; the release tag comes from inputs.tag.
           ref: ${{ inputs.tag || inputs.ref || github.ref }}
