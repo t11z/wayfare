@@ -115,7 +115,7 @@ jobs:
           # Under workflow_call github.ref is refs/heads/main; the release tag comes from inputs.tag.
           ref: ${{ inputs.tag || inputs.ref || github.ref }}
 
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         with:
           node-version: 22
           cache: npm
